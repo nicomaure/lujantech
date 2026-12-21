@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LujánTech — Redes, Enlaces de Antenas, Comanderas y Soporte IT | Luján de Cuyo</title>
-    <meta name="description" content="Infraestructura IT para PyMEs en Luján de Cuyo: enlaces inalámbricos entre antenas, conectividad de cámaras IP, redes para bodegas y corralones, y puestos de comanderas para gastronomía.">
-    <meta property="og:title" content="LujánTech — Infraestructura IT, Redes y Puestos Comerciales en Luján de Cuyo">
-    <meta property="og:description" content="Enlaces entre antenas, conectividad de cámaras, redes para bodegas/galpones y sistemas de comanderas para gastronomía en Luján de Cuyo, Mendoza.">
+    <title>LujánTech — Redes, Antenas, Comanderas y Soporte Informático In-Situ | Luján de Cuyo</title>
+    <meta name="description" content="Soluciones IT para PyMEs, comercios, bodegas y oficinas en Luján de Cuyo: enlaces de antenas, cámaras IP, puestos de comanderas y soporte de PCs (formateo, backups y configuración en el lugar sin mover tus equipos).">
+    <meta property="og:title" content="LujánTech — Redes, Comanderas y Soporte Informático In-Situ en Luján de Cuyo">
+    <meta property="og:description" content="Enlaces entre antenas, conectividad de cámaras, comanderas gastronómicas y soporte técnico de PCs (formateo, backups y configuración sin trasladar tus equipos) en Luján de Cuyo.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="imagenes/hero-antena-lujan.jpg">
 
@@ -19,6 +19,73 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="styles.css">
+
+    <!-- Datos Estructurados SEO Local (Luján de Cuyo, Mendoza) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "name": "LujánTech",
+          "url": "https://www.lujantech.com.ar",
+          "telephone": "+5492613315566",
+          "email": "contacto@lujantech.com.ar",
+          "image": "https://www.lujantech.com.ar/imagenes/hero-antena-lujan.jpg",
+          "description": "Infraestructura IT, enlaces inalámbricos entre antenas, conectividad de cámaras IP, puestos de comanderas para gastronomía y soporte técnico de PCs in-situ (formateo, backups y configuración) en Luján de Cuyo, Mendoza.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Luján de Cuyo",
+            "addressRegion": "Mendoza",
+            "addressCountry": "AR"
+          },
+          "areaServed": [
+            "Luján de Cuyo",
+            "Chacras de Coria",
+            "Vistalba",
+            "Mayor Drummond",
+            "Carrodilla",
+            "Perdriel",
+            "Agrelo",
+            "Las Compuertas",
+            "Ugarteche"
+          ],
+          "sameAs": [
+            "https://www.instagram.com/lujantechmza"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Tengo que desarmar y llevar mis computadoras o van al lugar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Vamos directamente a tu comercio, empresa, oficina, bodega o domicilio en Luján de Cuyo. Resolvemos formateos, backups, configuración e instalación en el lugar para que no tengas que desconectar cables ni quedarte días sin tus equipos."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Se pierde mi información o mis sistemas al formatear una PC?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Antes de formatear o reinstalar realizamos un backup completo de tus archivos, planillas, bases de datos y configuraciones, dejando nuevamente operativos tus programas, correo e impresoras en red."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Revisan redes, comanderas o enlaces de antenas que ya están instalados pero tienen cortes?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí. Diagnosticamos instalaciones existentes con microcortes, antenas desalineadas, interferencia Wi-Fi, cámaras IP desconectadas o comanderas que dejan de imprimir en hora pico."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
 
@@ -38,13 +105,13 @@
                 <a href="#rubros" id="nav-rubros" class="site-nav__link">Rubros</a>
                 <a href="#servicios" id="nav-servicios" class="site-nav__link">Servicios</a>
                 <a href="#casos" id="nav-casos" class="site-nav__link">Casos Reales</a>
-                <a href="#proceso" id="nav-proceso" class="site-nav__link">Proceso</a>
+                <a href="#preguntas" id="nav-preguntas" class="site-nav__link">Preguntas</a>
                 <a href="#contacto" id="nav-contacto" class="site-nav__link">Contacto</a>
             </nav>
 
             <div class="site-header__cta">
                 <a href="#contacto" id="header-cta-btn" class="btn btn--primary btn--sm">
-                    Pedir relevamiento
+                    Coordinar visita
                 </a>
                 <button type="button" id="mobile-menu-btn" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-drawer">
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
@@ -58,12 +125,12 @@
         <div id="mobile-drawer" class="mobile-drawer">
             <nav class="mobile-drawer__nav" aria-label="Navegación móvil">
                 <a href="#rubros" class="mobile-drawer__link">Soluciones por Rubro</a>
-                <a href="#servicios" class="mobile-drawer__link">Servicios Técnicos</a>
+                <a href="#servicios" class="mobile-drawer__link">Servicios y Soporte de PCs</a>
                 <a href="#casos" class="mobile-drawer__link">Casos Reales</a>
-                <a href="#proceso" class="mobile-drawer__link">Proceso de Trabajo</a>
+                <a href="#preguntas" class="mobile-drawer__link">Preguntas Frecuentes</a>
                 <a href="#contacto" class="mobile-drawer__link">Contacto</a>
             </nav>
-            <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20quisiera%20consultar%20por%20un%20relevamiento%20t%C3%A9cnico%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" id="mobile-whatsapp-btn" class="btn btn--primary" style="width: 100%;">
+            <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20quisiera%20coordinar%20una%20visita%20o%20consulta%20t%C3%A9cnica%20en%20Luj%C3%A1n%20de%20Cuyo." target="_blank" rel="noopener noreferrer" id="mobile-whatsapp-btn" class="btn btn--primary" style="width: 100%;">
                 Consultar por WhatsApp
             </a>
         </div>
@@ -74,17 +141,17 @@
         <section id="inicio" class="hero">
             <div class="container hero__grid">
                 <div class="hero__content reveal is-visible">
-                    <span class="overline">Infraestructura IT para Empresas · Luján de Cuyo</span>
-                    <h1 class="hero__title">Redes que no se cortan, cámaras conectadas y puestos listos para vender.</h1>
+                    <span class="overline">Infraestructura IT y Soporte In-Situ · Luján de Cuyo</span>
+                    <h1 class="hero__title">Redes que no se cortan, comanderas al día y tus PCs a punto sin moverlas.</h1>
                     <p class="hero__lead">
-                        Resuelvo la conectividad física y operativa de negocios en movimiento: armado de puestos de caja y comanderas para gastronomía, enlaces entre antenas para corralones y galpones, y redes estables para bodegas y comercios.
+                        Resuelvo la conectividad y el soporte informático de PyMEs, comercios, bodegas y oficinas directamente en tu lugar: enlaces entre antenas, cámaras IP, puestos de venta/comanderas y puesta a punto de equipos (formateo, backups y configuración) sin trasladar tus computadoras.
                     </p>
                     <div class="hero__actions">
-                        <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20quisiera%20coordinar%20un%20relevamiento%20t%C3%A9cnico%20en%20Luj%C3%A1n%20de%20Cuyo." target="_blank" rel="noopener noreferrer" id="hero-whatsapp-cta" class="btn btn--primary">
+                        <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20quisiera%20coordinar%20una%20visita%20t%C3%A9cnica%20en%20Luj%C3%A1n%20de%20Cuyo." target="_blank" rel="noopener noreferrer" id="hero-whatsapp-cta" class="btn btn--primary">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
                                 <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.1-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.134-.38-.232z"/>
                             </svg>
-                            Coordinar relevamiento
+                            Escribir por WhatsApp
                         </a>
                         <a href="#rubros" id="hero-rubros-cta" class="btn btn--secondary">
                             Ver soluciones por rubro
@@ -93,16 +160,16 @@
 
                     <div class="hero__specs">
                         <div>
-                            <span class="hero__spec-label">Atención Local</span>
-                            <span class="hero__spec-value">In-situ en Luján de Cuyo</span>
+                            <span class="hero__spec-label">Redes y Predios</span>
+                            <span class="hero__spec-value">Enlaces de Antenas y CCTV</span>
                         </div>
                         <div>
-                            <span class="hero__spec-label">Conectividad</span>
-                            <span class="hero__spec-value">Enlaces PtP, Redes y CCTV</span>
-                        </div>
-                        <div>
-                            <span class="hero__spec-label">Operación Comercial</span>
+                            <span class="hero__spec-label">Comercios</span>
                             <span class="hero__spec-value">Puestos POS y Comanderas</span>
+                        </div>
+                        <div>
+                            <span class="hero__spec-label">Equipos In-Situ</span>
+                            <span class="hero__spec-value">Formateo, Backups y Config</span>
                         </div>
                     </div>
                 </div>
@@ -112,41 +179,41 @@
                         <img src="imagenes/hero-antena-lujan.jpg" alt="Enlace inalámbrico exterior instalado en predio de Luján de Cuyo con la cordillera de fondo" class="hero__image" width="1280" height="960">
                     </div>
                     <figcaption class="hero__caption">
-                        <span class="hero__caption-title">Enlaces exteriores y redes para predios amplios</span>
+                        <span class="hero__caption-title">Atención en locales, galpones, bodegas y oficinas</span>
                         <span class="hero__caption-zones">Chacras · Vistalba · Perdriel · Agrelo · Centro</span>
                     </figcaption>
                 </figure>
             </div>
         </section>
 
-        <!-- Franja de Confianza B2B -->
+        <!-- Franja de Confianza -->
         <div class="trust-strip" aria-label="Diferenciales del servicio">
             <div class="container">
                 <ul class="trust-strip__list">
                     <li class="trust-strip__item">
                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                        <span><strong>Trato directo</strong> sin intermediarios</span>
-                    </li>
-                    <li class="trust-strip__item">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
                             <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
                         </svg>
-                        <span><strong>Visitas en planta,</strong> local o finca</span>
+                        <span><strong>Soporte en tu lugar:</strong> sin mover tus PCs</span>
+                    </li>
+                    <li class="trust-strip__item">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <span><strong>Trato directo</strong> con quien instala y responde</span>
                     </li>
                     <li class="trust-strip__item">
                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
                         </svg>
-                        <span><strong>Instalación ordenada</strong> sin frenar ventas</span>
+                        <span><strong>Horarios coordinados</strong> sin frenar tus ventas</span>
                     </li>
                     <li class="trust-strip__item">
                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437l1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008z" />
                         </svg>
-                        <span><strong>Equipos confiables</strong> (MikroTik / Ubiquiti)</span>
+                        <span><strong>Redes confiables</strong> (MikroTik / Ubiquiti)</span>
                     </li>
                 </ul>
             </div>
@@ -157,9 +224,9 @@
             <div class="container">
                 <div class="section-header reveal">
                     <span class="overline">Especialización por sector</span>
-                    <h2 class="section-title">Infraestructura pensada para el ritmo real de tu actividad</h2>
+                    <h2 class="section-title">Elegí tu rubro para ver cómo te ayudamos</h2>
                     <p class="section-subtitle">
-                        Cada rubro tiene puntos críticos distintos. Seleccioná tu sector para ver cómo ordenamos tu conectividad y tus puestos operativos.
+                        Desde enlaces de antenas en un predio industrial o comanderas en una pizzería hasta la puesta a punto completa de las computadoras de tu oficina sin retirarlas del lugar.
                     </p>
                 </div>
 
@@ -170,11 +237,15 @@
                     </button>
                     <button type="button" id="tab-corralones" class="sector-tab" role="tab" aria-selected="false" aria-controls="panel-corralones" data-sector="corralones">
                         <span class="sector-tab__index">02</span>
-                        Corralones, Galpones e Industria
+                        Corralones y Galpones
                     </button>
                     <button type="button" id="tab-bodegas" class="sector-tab" role="tab" aria-selected="false" aria-controls="panel-bodegas" data-sector="bodegas">
                         <span class="sector-tab__index">03</span>
-                        Bodegas, Fincas y Enoturismo
+                        Bodegas y Fincas
+                    </button>
+                    <button type="button" id="tab-soporte" class="sector-tab" role="tab" aria-selected="false" aria-controls="panel-soporte" data-sector="soporte">
+                        <span class="sector-tab__index">04</span>
+                        Oficinas y Soporte de PCs
                     </button>
                 </div>
 
@@ -200,7 +271,7 @@
                             </li>
                             <li>
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
-                                <span>Ordenamiento de cables y protección de equipos frente a calor, grasa o cortes eléctricos.</span>
+                                <span>Puesta a punto de la PC de caja en el mismo local, fuera de tu horario de despacho.</span>
                             </li>
                         </ul>
                         <div class="hero__actions" style="margin-bottom: 0;">
@@ -236,7 +307,7 @@
                             </li>
                             <li>
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
-                                <span>Saneamiento de racks, switches PoE y puestos de despacho/stock en depósito.</span>
+                                <span>Saneamiento de racks, switches PoE y mantenimiento in-situ de las PCs de ventas y despacho.</span>
                             </li>
                         </ul>
                         <div class="hero__actions" style="margin-bottom: 0;">
@@ -272,7 +343,7 @@
                             </li>
                             <li>
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
-                                <span>Conectividad para cámaras perimetrales y respaldos automáticos de documentación crítica.</span>
+                                <span>Soporte en planta para notebooks y equipos administrativos con esquemas de backup seguro.</span>
                             </li>
                         </ul>
                         <div class="hero__actions" style="margin-bottom: 0;">
@@ -280,6 +351,42 @@
                                 Coordinar visita en bodega / finca
                             </a>
                             <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20queremos%20consultar%20por%20conectividad%20y%20redes%20para%20una%20bodega%2Ffinca%20en%20Luj%C3%A1n." target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
+                                WhatsApp directo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Panel 4: Oficinas, Estudios y Soporte de PCs In-Situ -->
+                <article id="panel-soporte" class="sector-panel" role="tabpanel" aria-labelledby="tab-soporte">
+                    <div class="sector-panel__media">
+                        <img src="imagenes/servicio-soporte-insitu.jpg" alt="Soporte técnico informático realizando backup, formateo y configuración de PC directamente en escritorio de oficina" width="1280" height="720" loading="lazy">
+                    </div>
+                    <div class="sector-panel__body">
+                        <span class="sector-panel__tag">PyMEs · Estudios · Oficinas · Equipos Particulares</span>
+                        <h3 class="sector-panel__title">Formateo, backups y configuración en tu escritorio, sin mover tus equipos</h3>
+                        <p class="sector-panel__desc">
+                            Si tenés una PyME, estudio o trabajás con tu computadora, no podés desarmar todo y quedarte tres días sin facturar. Voy al lugar y dejo tus equipos rápidos, respaldados y conectados con todos sus periféricos.
+                        </p>
+                        <ul class="sector-checklist">
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                                <span>Formateo limpio, instalación y optimización de Windows o Linux, eliminación de lentitud/virus y mejora con discos SSD.</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                                <span>Backups completos antes de intervenir y programación de copias de seguridad automáticas para proteger tus archivos y bases de datos.</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                                <span>Configuración in-situ de programas de trabajo, correo electrónico, carpetas compartidas e impresoras en red.</span>
+                            </li>
+                        </ul>
+                        <div class="hero__actions" style="margin-bottom: 0;">
+                            <a href="#contacto" class="btn btn--primary btn--sm js-prefill-service" data-service-value="Soporte de equipos: formateo, backup y configuración en el lugar">
+                                Pedir soporte de PC en el lugar
+                            </a>
+                            <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20necesito%20soporte%20para%20PC%2Fnotebook%20(formateo%2C%20backup%20o%20configuraci%C3%B3n%20en%20el%20lugar)." target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
                                 WhatsApp directo
                             </a>
                         </div>
@@ -294,10 +401,10 @@
                 <div class="section-header section-header--split reveal">
                     <div class="section-header__title-group">
                         <span class="overline">Capacidades Técnicas</span>
-                        <h2 class="section-title">Qué instalamos, diagnosticamos y dejamos funcionando</h2>
+                        <h2 class="section-title">Un solo referente técnico para tu red, tus puestos y tus computadoras</h2>
                     </div>
                     <p class="section-subtitle section-header__desc" style="margin-top: 0;">
-                        Soluciones concretas orientadas a estabilidad comercial, orden en el cableado y facilidad de mantenimiento.
+                        Soluciones integrales para que no tengas que llamar a una persona distinta por las antenas, otra por la comandera y otra para formatear o respaldar una PC.
                     </p>
                 </div>
 
@@ -359,24 +466,37 @@
                         <div class="service-card__meta">Cámaras IP · Switches PoE · Enlaces a NVR / DVR</div>
                     </article>
 
-                    <!-- Servicio 04 -->
+                    <!-- Servicio 04: Soporte Informático In-Situ -->
                     <article class="service-card reveal">
                         <div>
                             <div class="service-card__top">
-                                <span class="service-card__num">04 / CONTINUIDAD EN OFICINA Y MOSTRADOR</span>
+                                <span class="service-card__num">04 / SOPORTE INFORMÁTICO EN EL LUGAR</span>
                                 <span class="service-card__icon" aria-hidden="true">
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 01.9-2.7L5.737 5.1a3.375 3.375 0 012.7-1.35h7.126c1.062 0 2.062.5 2.7 1.35l2.587 3.45a4.5 4.5 0 01.9 2.7m0 0a3 3 0 01-3 3m0 3h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008zm-3 6h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25" />
                                     </svg>
                                 </span>
                             </div>
-                            <h3 class="service-card__title">Puestos Administrativos y Respaldos</h3>
+                            <h3 class="service-card__title">Soporte de PCs, Formateo y Backups In-Situ</h3>
                             <p class="service-card__desc">
-                                Puesta a punto, actualización y mantenimiento preventivo de las computadoras de administración, facturación y despacho. Esquemas de backup automático para resguardar bases de datos y archivos del negocio.
+                                Formateo, reinstalación de Windows y Linux, optimización de PCs y notebooks lentas, backups automáticos o manuales y configuración completa de programas, correo e impresoras. Todo resuelto en tu negocio o domicilio sin trasladar tus equipos.
                             </p>
                         </div>
-                        <div class="service-card__meta">Equipos Comerciales · Backups Automáticos · Soporte PyME</div>
+                        <div class="service-card__meta">Formateo · Backups Seguros · Configuración In-Situ · SSD</div>
                     </article>
+                </div>
+
+                <!-- Destacado In-Situ -->
+                <div class="insitu-callout reveal">
+                    <div class="insitu-callout__body">
+                        <h3 class="insitu-callout__title">¿Sos una PyME o profesional y no podés mover tus computadoras?</h3>
+                        <p class="insitu-callout__text">
+                            Vamos directamente a tu local, administración, estudio o domicilio en Luján de Cuyo. Tus datos quedan resguardados frente a vos y dejamos la PC conectada a tus impresoras, red y sistemas en el mismo puesto de trabajo.
+                        </p>
+                    </div>
+                    <a href="#contacto" id="insitu-callout-cta" class="btn btn--primary btn--sm js-prefill-service" data-service-value="Soporte de equipos: formateo, backup y configuración en el lugar">
+                        Coordinar soporte en mi lugar
+                    </a>
                 </div>
             </div>
         </section>
@@ -386,9 +506,9 @@
             <div class="container">
                 <div class="section-header reveal">
                     <span class="overline">Problemas frecuentes que resolvemos</span>
-                    <h2 class="section-title">Escenarios reales en comercios y predios de Luján</h2>
+                    <h2 class="section-title">Escenarios reales en comercios, empresas y oficinas de Luján</h2>
                     <p class="section-subtitle">
-                        Ejemplos concretos de intervenciones habituales donde una red bien diseñada evita pérdidas de tiempo y ventas.
+                        Intervenciones habituales donde una buena configuración en el lugar evita pérdidas de tiempo, información y ventas.
                     </p>
                 </div>
 
@@ -449,6 +569,25 @@
                             <p class="case-row__result">Cobertura pareja en todo el predio protegiendo la seguridad de la red administrativa y facturación.</p>
                         </div>
                     </div>
+
+                    <div class="case-row">
+                        <div>
+                            <span class="case-row__sector">Administración PyME y Estudio</span>
+                            <span class="case-row__zone">Soporte de PCs · Sin retiro</span>
+                        </div>
+                        <div>
+                            <span class="case-row__col-label">Problema detectado</span>
+                            <p class="case-row__text">PCs muy lentas y sin respaldo que no podían sacarse de la oficina por tener facturación e impresoras compartidas.</p>
+                        </div>
+                        <div>
+                            <span class="case-row__col-label">Intervención</span>
+                            <p class="case-row__text">Backup completo en el lugar, formateo limpio, optimización del sistema y reconfiguración de red, correo e impresoras.</p>
+                        </div>
+                        <div>
+                            <span class="case-row__col-label">Resultado</span>
+                            <p class="case-row__result">Equipos ágiles como nuevos, datos 100% resguardados y cero días de facturación perdidos.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -460,39 +599,39 @@
                     <span class="overline">Metodología de trabajo</span>
                     <h2 class="section-title">Orden, diagnóstico claro y cero improvisación</h2>
                     <p class="section-subtitle">
-                        Trabajamos coordinando horarios para interferir lo mínimo posible con la atención al público o el despacho de mercadería.
+                        Nos adaptamos a la operatoria de tu negocio para resolver tanto una infraestructura completa como la puesta a punto de tus computadoras.
                     </p>
                 </div>
 
                 <div class="process-grid">
                     <div class="process-step reveal">
                         <span class="process-step__num">PASO 01</span>
-                        <h3 class="process-step__title">Relevamiento en el lugar</h3>
-                        <p class="process-step__desc">Visitamos tu local, galpón o bodega para medir distancias, línea de vista de antenas, cableado existente y puntos críticos.</p>
+                        <h3 class="process-step__title">Contacto o visita</h3>
+                        <p class="process-step__desc">Evaluamos tu necesidad por WhatsApp o relevamos tu local, galpón, bodega u oficina en Luján de Cuyo.</p>
                     </div>
                     <div class="process-step reveal">
                         <span class="process-step__num">PASO 02</span>
-                        <h3 class="process-step__title">Propuesta y presupuesto</h3>
-                        <p class="process-step__desc">Te presentamos una solución honesta y escalable, recomendando los equipos exactos que tu operación necesita (ni de menos, ni gastos innecesarios).</p>
+                        <h3 class="process-step__title">Presupuesto honesto</h3>
+                        <p class="process-step__desc">Te presentamos un diagnóstico claro y sin sorpresas, recomendando exactamente lo que conviene reparar, optimizar o instalar.</p>
                     </div>
                     <div class="process-step reveal">
                         <span class="process-step__num">PASO 03</span>
-                        <h3 class="process-step__title">Instalación prolija</h3>
-                        <p class="process-step__desc">Montaje ordenado, identificación de cables/IPs y pruebas de carga reales con tus comanderas, cámaras o puestos antes de retirarnos.</p>
+                        <h3 class="process-step__title">Ejecución en tu lugar</h3>
+                        <p class="process-step__desc">Resguardamos tus datos (backup), instalamos o configuramos de forma prolija y probamos todo en tu mismo entorno de trabajo.</p>
                     </div>
                     <div class="process-step reveal">
                         <span class="process-step__num">PASO 04</span>
-                        <h3 class="process-step__title">Soporte y seguimiento</h3>
-                        <p class="process-step__desc">Quedás en contacto directo con quien conoce tu red por dentro, con opción de mantenimiento periódico para empresas.</p>
+                        <h3 class="process-step__title">Soporte y respaldo</h3>
+                        <p class="process-step__desc">Quedás en contacto directo con quien ya conoce tus equipos y tu red, para futuras ampliaciones o mantenimiento preventivo.</p>
                     </div>
                 </div>
 
                 <div class="about-banner reveal">
                     <div>
                         <span class="overline">Respaldo Local</span>
-                        <h3 class="about-banner__title">Hablás directo con el técnico que releva, instala y responde</h3>
+                        <h3 class="about-banner__title">Hablás directo con el profesional que releva, configura y responde</h3>
                         <p class="about-banner__text">
-                            Soy de Luján de Cuyo y conozco de primera mano la dinámica de los comercios gastronómicos, depósitos y establecimientos vitivinícolas de la zona. Mi prioridad es que tu infraestructura quede documentada, limpia y funcionando de forma previsible.
+                            Soy de Luján de Cuyo y ofrezco un trato personal, transparente y enfocado en resultados reales: desde dejar estable un enlace de antenas entre galpones o una comandera de cocina, hasta formatear, respaldar y dejar impecables las computadoras de tu negocio o estudio sin moverlas de su escritorio.
                         </p>
                     </div>
                     <div class="about-banner__zones">
@@ -505,15 +644,95 @@
             </div>
         </section>
 
+        <!-- Preguntas Frecuentes -->
+        <section id="preguntas" class="section">
+            <div class="container faq-layout">
+                <div class="reveal">
+                    <span class="overline">Dudas habituales</span>
+                    <h2 class="section-title">Preguntas frecuentes antes de coordinar</h2>
+                    <p class="section-subtitle">
+                        Si tenés una urgencia operativa con una comandera, una red caída o un equipo que necesitás usar hoy, escribinos directo por WhatsApp.
+                    </p>
+                    <div style="margin-top: 1.75rem;">
+                        <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20tengo%20una%20consulta%20r%C3%A1pida%20sobre%20sus%20servicios." target="_blank" rel="noopener noreferrer" id="faq-whatsapp-cta" class="btn btn--secondary btn--sm">
+                            Hacer una consulta rápida
+                        </a>
+                    </div>
+                </div>
+
+                <div class="faq-list reveal">
+                    <details class="faq-item" open>
+                        <summary class="faq-question">
+                            <span>¿Tengo que desarmar y llevar mis computadoras o van al lugar?</span>
+                            <span class="faq-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                            </span>
+                        </summary>
+                        <p class="faq-answer">
+                            Vamos directamente a tu comercio, empresa, oficina, bodega o domicilio en Luján de Cuyo. La gran ventaja es que no tenés que desconectar cables ni quedarte días sin tus equipos, y además dejamos configuradas en el momento tus impresoras, comanderas y carpetas en red tal cual las usás a diario.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>¿Se pierde mi información o mis programas al formatear una PC?</span>
+                            <span class="faq-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                            </span>
+                        </summary>
+                        <p class="faq-answer">
+                            No. Antes de cualquier formateo o reinstalación hacemos un backup completo y verificado de tus documentos, planillas, fotos, bases de datos y configuraciones. Además podemos dejarte configurado un sistema de copias de seguridad automáticas para que estés siempre cubierto.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>¿Revisan antenas, cámaras o redes que ya están puestas pero se cortan?</span>
+                            <span class="faq-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                            </span>
+                        </summary>
+                        <p class="faq-answer">
+                            Sí, es uno de los trabajos que más realizamos. No siempre hace falta comprar todo nuevo: muchas veces los cortes en cámaras de un corralón o entre naves de una bodega se deben a antenas desalineadas, canales saturados, fichas sulfatadas o conflictos de IP que resolvemos tras un buen diagnóstico.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>¿Pueden trabajar fuera del horario pico de mi pizzería o comercio?</span>
+                            <span class="faq-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                            </span>
+                        </summary>
+                        <p class="faq-answer">
+                            Totalmente. Coordinamos el armado de puestos de caja, cableado de comanderas o formateo de la PC principal en franjas donde el local está cerrado al público o con baja actividad, para que cuando abras tengas todo probado y listo para facturar.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>¿Atienden tanto a empresas grandes/PyMEs como a particulares o profesionales?</span>
+                            <span class="faq-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                            </span>
+                        </summary>
+                        <p class="faq-answer">
+                            Sí. Atendemos desde redes y enlaces en corralones, locales gastronómicos y bodegas hasta profesionales independientes, oficinas administrativas y equipos particulares en Luján de Cuyo que buscan un servicio serio, prolijo y a domicilio.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
         <!-- Contacto -->
-        <section id="contacto" class="section">
+        <section id="contacto" class="section section--alt">
             <div class="container contact-grid">
                 <div class="contact-direct reveal">
                     <div>
                         <span class="overline">Contacto Directo</span>
-                        <h2 class="section-title">Coordinemos una revisión técnica</h2>
+                        <h2 class="section-title">Contame qué necesitás resolver</h2>
                         <p class="section-subtitle">
-                            Contame brevemente qué rubro tenés y qué necesitás armar o revisar. Por WhatsApp suelo responder más rápido cuando estoy en calle o instalaciones.
+                            Podés enviarme tu consulta por correo o mandarla armada directo a mi WhatsApp con un clic para coordinar visita o presupuesto.
                         </p>
                     </div>
 
@@ -525,7 +744,7 @@
                                 </svg>
                             </span>
                             <span>
-                                <span class="contact-channel__label">WhatsApp / Teléfono</span>
+                                <span class="contact-channel__label">WhatsApp / Teléfono Directo</span>
                                 <span class="contact-channel__value">261 331-5566</span>
                             </span>
                         </a>
@@ -565,8 +784,8 @@
                             </div>
 
                             <div class="form-field">
-                                <label for="input-company" class="form-label">Empresa / Comercio</label>
-                                <input type="text" name="empresa" id="input-company" placeholder="Ej: Pizzería / Corralón / Bodega" class="form-control">
+                                <label for="input-company" class="form-label">Empresa, Comercio o Particular (opcional)</label>
+                                <input type="text" name="empresa" id="input-company" placeholder="Ej: Pizzería / Corralón / Estudio / Particular" class="form-control">
                             </div>
 
                             <div class="form-field form-field--full">
@@ -575,8 +794,8 @@
                                     <option value="Enlaces de antenas, redes y cámaras (Corralón / Galpón)">Enlaces de antenas, redes y cámaras (Corralón / Galpón)</option>
                                     <option value="Puestos de venta y comanderas (Gastronomía / Comercio)">Puestos de venta y comanderas (Gastronomía / Comercio)</option>
                                     <option value="Infraestructura de red y Wi-Fi (Bodega / Finca)">Infraestructura de red y Wi-Fi (Bodega / Finca)</option>
-                                    <option value="Mantenimiento de puestos administrativos y backups">Mantenimiento de puestos administrativos y backups</option>
-                                    <option value="Otra consulta técnica para empresa">Otra consulta técnica</option>
+                                    <option value="Soporte de equipos: formateo, backup y configuración en el lugar">Soporte de equipos: formateo, backup y configuración en el lugar</option>
+                                    <option value="Otra consulta técnica">Otra consulta técnica</option>
                                 </select>
                             </div>
 
@@ -587,18 +806,27 @@
 
                             <div class="form-field">
                                 <label for="input-email" class="form-label">Correo Electrónico</label>
-                                <input type="email" name="email" id="input-email" placeholder="nombre@empresa.com" class="form-control" required>
+                                <input type="email" name="email" id="input-email" placeholder="tu@email.com" class="form-control" required>
                             </div>
 
                             <div class="form-field form-field--full">
-                                <label for="input-message" class="form-label">Detalle de la consulta o ubicación</label>
-                                <textarea name="message" id="input-message" rows="4" placeholder="Contame brevemente qué equipos o sectores quieren conectar y en qué zona de Luján están..." class="form-control" required></textarea>
+                                <label for="input-message" class="form-label">Detalle de la consulta y zona en Luján</label>
+                                <textarea name="message" id="input-message" rows="4" placeholder="Contame brevemente qué necesitás instalar, revisar o formatear y en qué zona estás..." class="form-control" required></textarea>
                             </div>
                         </div>
 
-                        <button type="submit" id="submit-contact-btn" class="btn btn--primary form-submit">
-                            Enviar solicitud de relevamiento
-                        </button>
+                        <div class="form-actions">
+                            <button type="submit" id="submit-contact-btn" class="btn btn--primary">
+                                Enviar por correo
+                            </button>
+                            <button type="button" id="send-whatsapp-form-btn" class="btn btn--secondary">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" style="color: var(--accent-primary);">
+                                    <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.1-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.134-.38-.232z"/>
+                                </svg>
+                                Enviar por WhatsApp
+                            </button>
+                        </div>
+                        <p class="form-note">Atención en Luján de Cuyo y alrededores · Respuesta rápida en el día</p>
                         <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
                     </form>
                 </div>
@@ -610,7 +838,7 @@
     <footer class="site-footer">
         <div class="container site-footer__inner">
             <div class="site-footer__meta">
-                <strong style="color: var(--text-primary);">LujánTech</strong> — Infraestructura IT, Redes y Puestos Comerciales en Luján de Cuyo, Mendoza.<br>
+                <strong style="color: var(--text-primary);">LujánTech</strong> — Redes, Enlaces de Antenas, Comanderas y Soporte Informático In-Situ en Luján de Cuyo, Mendoza.<br>
                 Tel / WhatsApp: <a href="https://wa.me/5492613315566">261 331-5566</a> · Email: <a href="mailto:contacto@lujantech.com.ar">contacto@lujantech.com.ar</a>
             </div>
             <div class="site-footer__credit">
@@ -672,7 +900,7 @@
                 });
             });
 
-            // 3. Pre-selección automática del rubro en el formulario al hacer clic desde un panel
+            // 3. Pre-selección automática del servicio en el formulario
             const serviceSelect = document.getElementById('service-select');
             document.querySelectorAll('.js-prefill-service').forEach(function (trigger) {
                 trigger.addEventListener('click', function () {
@@ -683,7 +911,27 @@
                 });
             });
 
-            // 4. Animaciones suaves al hacer scroll
+            // 4. Botón para enviar los campos cargados directo a WhatsApp
+            const whatsappFormBtn = document.getElementById('send-whatsapp-form-btn');
+            if (whatsappFormBtn) {
+                whatsappFormBtn.addEventListener('click', function () {
+                    const nameVal = (document.getElementById('input-name')?.value || '').trim();
+                    const companyVal = (document.getElementById('input-company')?.value || '').trim();
+                    const serviceVal = (serviceSelect?.value || '').trim();
+                    const messageVal = (document.getElementById('input-message')?.value || '').trim();
+
+                    const parts = ['Hola LujánTech, te escribo desde la web:'];
+                    if (nameVal) parts.push('• Nombre: ' + nameVal + (companyVal ? ' (' + companyVal + ')' : ''));
+                    else if (companyVal) parts.push('• Comercio/Empresa: ' + companyVal);
+                    if (serviceVal) parts.push('• Necesidad: ' + serviceVal);
+                    if (messageVal) parts.push('• Detalle: ' + messageVal);
+
+                    const waUrl = 'https://wa.me/5492613315566?text=' + encodeURIComponent(parts.join('\n'));
+                    window.open(waUrl, '_blank', 'noopener,noreferrer');
+                });
+            }
+
+            // 5. Animaciones suaves al hacer scroll
             const revealItems = document.querySelectorAll('.reveal:not(.is-visible)');
             if ('IntersectionObserver' in window) {
                 const observer = new IntersectionObserver(function (entries, obs) {
@@ -704,7 +952,7 @@
                 });
             }
 
-            // 5. Envío del formulario vía Formspree
+            // 6. Envío del formulario vía Formspree
             const form = document.getElementById('contact-form');
             const statusDiv = document.getElementById('form-status');
             const submitBtn = document.getElementById('submit-contact-btn');
@@ -724,7 +972,7 @@
                     }).then(function (response) {
                         if (submitBtn) submitBtn.disabled = false;
                         if (response.ok) {
-                            statusDiv.textContent = '¡Gracias! Recibimos tu solicitud y te contactaremos a la brevedad.';
+                            statusDiv.textContent = '¡Gracias! Recibimos tu consulta y te responderemos a la brevedad.';
                             statusDiv.className = 'form-status form-status--ok';
                             form.reset();
                         } else {
@@ -732,17 +980,17 @@
                                 if (resData && Object.hasOwn(resData, 'errors')) {
                                     statusDiv.textContent = resData.errors.map(function (e) { return e.message; }).join(', ');
                                 } else {
-                                    statusDiv.textContent = 'No pudimos enviar el formulario. Podés escribirnos directo por WhatsApp.';
+                                    statusDiv.textContent = 'No pudimos enviar el correo. Podés usar el botón "Enviar por WhatsApp".';
                                 }
                                 statusDiv.className = 'form-status form-status--error';
                             }).catch(function () {
-                                statusDiv.textContent = 'No pudimos enviar el formulario. Podés escribirnos directo por WhatsApp.';
+                                statusDiv.textContent = 'No pudimos enviar el correo. Podés usar el botón "Enviar por WhatsApp".';
                                 statusDiv.className = 'form-status form-status--error';
                             });
                         }
                     }).catch(function () {
                         if (submitBtn) submitBtn.disabled = false;
-                        statusDiv.textContent = 'Error de conexión. Podés escribirnos directo por WhatsApp al 261 331-5566.';
+                        statusDiv.textContent = 'Error de conexión. Usá el botón "Enviar por WhatsApp" para escribirnos directo.';
                         statusDiv.className = 'form-status form-status--error';
                     });
                 });
