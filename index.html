@@ -1,403 +1,752 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LujánTech - Soporte Informático - Luján de Cuyo</title>
-    <meta name="description" content="Soporte técnico informático personal para hogares y empresas en Luján de Cuyo. Soluciones expertas en hardware, software, redes y más.">
-    <!-- INICIO: Favicon PNG -->
-    <!-- Enlace al favicon.png cuadrado y optimizado. -->
-    <!-- Asegúrate de que el archivo 'favicon.png' esté en la misma carpeta que este HTML. -->
+    <title>LujánTech — Redes, Enlaces de Antenas, Comanderas y Soporte IT | Luján de Cuyo</title>
+    <meta name="description" content="Infraestructura IT para PyMEs en Luján de Cuyo: enlaces inalámbricos entre antenas, conectividad de cámaras IP, redes para bodegas y corralones, y puestos de comanderas para gastronomía.">
+    <meta property="og:title" content="LujánTech — Infraestructura IT, Redes y Puestos Comerciales en Luján de Cuyo">
+    <meta property="og:description" content="Enlaces entre antenas, conectividad de cámaras, redes para bodegas/galpones y sistemas de comanderas para gastronomía en Luján de Cuyo, Mendoza.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="imagenes/hero-antena-lujan.jpg">
+
     <link rel="icon" href="imagenes/favicon.png" type="image/png">
     <link rel="apple-touch-icon" href="imagenes/favicon.png">
-    <!-- FIN: Favicon PNG -->
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Google Fonts: Poppins -->
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Estilos personalizados -->
-    <style>
-        body {
-            font-family: 'Poppins', sans-serif;
-            background-color: #0d1117;
-            color: #c9d1d9;
-            /* Efecto Aurora de fondo */
-            background-image: radial-gradient(at 27% 37%, hsla(203, 92%, 75%, 0.1) 0px, transparent 50%),
-                              radial-gradient(at 97% 21%, hsla(273, 91%, 76%, 0.1) 0px, transparent 50%),
-                              radial-gradient(at 52% 99%, hsla(190, 95%, 76%, 0.1) 0px, transparent 50%),
-                              radial-gradient(at 10% 29%, hsla(259, 91%, 76%, 0.1) 0px, transparent 50%),
-                              radial-gradient(at 97% 96%, hsla(188, 95%, 76%, 0.1) 0px, transparent 50%),
-                              radial-gradient(at 33% 50%, hsla(268, 91%, 76%, 0.1) 0px, transparent 50%),
-                              radial-gradient(at 79% 53%, hsla(207, 95%, 76%, 0.1) 0px, transparent 50%);
-        }
-        ::selection {
-            background-color: #34d399; /* Verde esmeralda más brillante */
-            color: #0d1117;
-        }
-        .whatsapp-float {
-            position: fixed;
-            width: 60px;
-            height: 60px;
-            bottom: 40px;
-            right: 40px;
-            background-color: #25d366;
-            color: #FFF;
-            border-radius: 50px;
-            text-align: center;
-            font-size: 30px;
-            box-shadow: 0 0 20px rgba(37, 211, 102, 0.4);
-            z-index: 100;
-            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
-        }
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 0 30px rgba(37, 211, 102, 0.6);
-        }
-        .fade-in-up {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-        }
-        .visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-        /* Efecto de cristal */
-        .glassmorphism {
-            background: rgba(17, 24, 39, 0.6); /* Un poco más opaco para legibilidad */
-            -webkit-backdrop-filter: blur(12px);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        .primary-button {
-            background-color: #10b981;
-            color: white;
-            transition: all 0.3s ease;
-            box-shadow: 0 0 15px rgba(16, 185, 129, 0.4);
-        }
-        .primary-button:hover {
-            background-color: #34d399;
-            box-shadow: 0 0 25px rgba(16, 185, 129, 0.6);
-            transform: translateY(-2px);
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body class="bg-slate-900 text-slate-300 antialiased">
+<body>
 
     <!-- Header -->
-    <header class="glassmorphism fixed top-0 left-0 right-0 z-50">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <!-- Logo -->
-            <a href="#" class="flex items-center space-x-2">
-                <svg class="w-8 h-8 text-emerald-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z" />
-                </svg>
-                <span class="text-2xl font-bold text-white">Luján<span class="text-emerald-400">Tech</span></span>
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a href="#inicio" id="site-logo" class="brand" aria-label="LujánTech Inicio">
+                <span class="brand__mark" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z" />
+                    </svg>
+                </span>
+                <span class="brand__text">Luján<span>Tech</span></span>
             </a>
-            <!-- Navegación Desktop -->
-            <nav class="hidden md:flex space-x-8">
-                <a href="#inicio" class="text-slate-300 hover:text-emerald-400 transition-colors font-medium">Inicio</a>
-                <a href="#servicios" class="text-slate-300 hover:text-emerald-400 transition-colors font-medium">Servicios</a>
-                <a href="#proceso" class="text-slate-300 hover:text-emerald-400 transition-colors font-medium">Mi Proceso</a>
-                <a href="#nosotros" class="text-slate-300 hover:text-emerald-400 transition-colors font-medium">Sobre Mí</a>
+
+            <nav class="site-nav" aria-label="Navegación principal">
+                <a href="#rubros" id="nav-rubros" class="site-nav__link">Rubros</a>
+                <a href="#servicios" id="nav-servicios" class="site-nav__link">Servicios</a>
+                <a href="#casos" id="nav-casos" class="site-nav__link">Casos Reales</a>
+                <a href="#proceso" id="nav-proceso" class="site-nav__link">Proceso</a>
+                <a href="#contacto" id="nav-contacto" class="site-nav__link">Contacto</a>
             </nav>
-            <a href="#contacto" class="hidden md:block primary-button font-bold py-2.5 px-5 rounded-lg">
-                Contactar
-            </a>
-            <!-- Botón Hamburguesa para Móvil -->
-            <div class="md:hidden">
-                <button id="menu-btn" class="text-slate-300 hover:text-emerald-400 focus:outline-none">
-                     <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+
+            <div class="site-header__cta">
+                <a href="#contacto" id="header-cta-btn" class="btn btn--primary btn--sm">
+                    Pedir relevamiento
+                </a>
+                <button type="button" id="mobile-menu-btn" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-drawer">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
                     </svg>
                 </button>
             </div>
         </div>
 
         <!-- Menú Móvil -->
-        <div id="mobile-menu" class="hidden md:hidden">
-            <a href="#inicio" class="block text-center py-3 text-slate-300 hover:bg-slate-800 hover:text-emerald-400 transition-colors">Inicio</a>
-            <a href="#servicios" class="block text-center py-3 text-slate-300 hover:bg-slate-800 hover:text-emerald-400 transition-colors">Servicios</a>
-            <a href="#proceso" class="block text-center py-3 text-slate-300 hover:bg-slate-800 hover:text-emerald-400 transition-colors">Mi Proceso</a>
-            <a href="#nosotros" class="block text-center py-3 text-slate-300 hover:bg-slate-800 hover:text-emerald-400 transition-colors">Sobre Mí</a>
-            <a href="#contacto" class="block text-center py-4 px-6 text-slate-300">
-                <span class="primary-button font-bold py-2.5 px-5 rounded-lg w-full inline-block">Contactar</span>
+        <div id="mobile-drawer" class="mobile-drawer">
+            <nav class="mobile-drawer__nav" aria-label="Navegación móvil">
+                <a href="#rubros" class="mobile-drawer__link">Soluciones por Rubro</a>
+                <a href="#servicios" class="mobile-drawer__link">Servicios Técnicos</a>
+                <a href="#casos" class="mobile-drawer__link">Casos Reales</a>
+                <a href="#proceso" class="mobile-drawer__link">Proceso de Trabajo</a>
+                <a href="#contacto" class="mobile-drawer__link">Contacto</a>
+            </nav>
+            <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20quisiera%20consultar%20por%20un%20relevamiento%20t%C3%A9cnico%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" id="mobile-whatsapp-btn" class="btn btn--primary" style="width: 100%;">
+                Consultar por WhatsApp
             </a>
         </div>
     </header>
 
     <main>
-        <!-- Sección Hero -->
-        <section id="inicio" class="min-h-screen flex items-center pt-20">
-            <div class="container mx-auto grid md:grid-cols-2 items-center gap-12 px-6">
-                <div class="text-center md:text-left fade-in-up">
-                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-4">Soluciones Técnicas Resultados Reales</h1>
-                    <p class="text-lg text-slate-400 max-w-xl mx-auto md:mx-0 mb-8">Servicio técnico informático personal y dedicado. Diagnóstico, reparación y optimización para tus equipos en Luján de Cuyo.</p>
-                    <a href="#servicios" class="primary-button font-bold py-3 px-8 rounded-lg text-lg inline-block">
-                        Ver mis servicios
-                    </a>
-                </div>
-                <div class="relative h-80 md:h-[500px] w-full fade-in-up" style="transition-delay: 200ms;">
-                    <!-- Imagen de fondo -->
-                    <div class="absolute inset-0 bg-cover bg-center rounded-xl" style="background-image: url('imagenes/lujantechvideo.gif');"></div>
-                    <!-- Capa oscura para mejorar contraste -->
-                    <div class="absolute inset-0 bg-slate-900/50 rounded-xl"></div>
-                    <!-- Contenedor del logo superpuesto -->
-                    <div class="absolute inset-0 flex items-center justify-center p-8">
-                        <div class="text-center opacity-80" style="mix-blend-mode: screen; text-shadow: 0 0 15px rgba(52, 211, 153, 0.5);">
-                            <!-- Logo SVG -->
-                            <svg class="w-24 h-24 md:w-32 md:h-32 text-emerald-400 mx-auto" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
-                              <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z" />
+        <!-- Hero -->
+        <section id="inicio" class="hero">
+            <div class="container hero__grid">
+                <div class="hero__content reveal is-visible">
+                    <span class="overline">Infraestructura IT para Empresas · Luján de Cuyo</span>
+                    <h1 class="hero__title">Redes que no se cortan, cámaras conectadas y puestos listos para vender.</h1>
+                    <p class="hero__lead">
+                        Resuelvo la conectividad física y operativa de negocios en movimiento: armado de puestos de caja y comanderas para gastronomía, enlaces entre antenas para corralones y galpones, y redes estables para bodegas y comercios.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20quisiera%20coordinar%20un%20relevamiento%20t%C3%A9cnico%20en%20Luj%C3%A1n%20de%20Cuyo." target="_blank" rel="noopener noreferrer" id="hero-whatsapp-cta" class="btn btn--primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.1-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.134-.38-.232z"/>
                             </svg>
-                            <!-- Nombre -->
-                            <span class="text-4xl md:text-5xl font-extrabold text-white tracking-widest mt-4 block">Luján<span class="text-emerald-400">Tech</span></span>
+                            Coordinar relevamiento
+                        </a>
+                        <a href="#rubros" id="hero-rubros-cta" class="btn btn--secondary">
+                            Ver soluciones por rubro
+                        </a>
+                    </div>
+
+                    <div class="hero__specs">
+                        <div>
+                            <span class="hero__spec-label">Atención Local</span>
+                            <span class="hero__spec-value">In-situ en Luján de Cuyo</span>
+                        </div>
+                        <div>
+                            <span class="hero__spec-label">Conectividad</span>
+                            <span class="hero__spec-value">Enlaces PtP, Redes y CCTV</span>
+                        </div>
+                        <div>
+                            <span class="hero__spec-label">Operación Comercial</span>
+                            <span class="hero__spec-value">Puestos POS y Comanderas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <figure class="hero__media reveal is-visible">
+                    <div class="hero__image-wrap">
+                        <img src="imagenes/hero-antena-lujan.jpg" alt="Enlace inalámbrico exterior instalado en predio de Luján de Cuyo con la cordillera de fondo" class="hero__image" width="1280" height="960">
+                    </div>
+                    <figcaption class="hero__caption">
+                        <span class="hero__caption-title">Enlaces exteriores y redes para predios amplios</span>
+                        <span class="hero__caption-zones">Chacras · Vistalba · Perdriel · Agrelo · Centro</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Franja de Confianza B2B -->
+        <div class="trust-strip" aria-label="Diferenciales del servicio">
+            <div class="container">
+                <ul class="trust-strip__list">
+                    <li class="trust-strip__item">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <span><strong>Trato directo</strong> sin intermediarios</span>
+                    </li>
+                    <li class="trust-strip__item">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                        </svg>
+                        <span><strong>Visitas en planta,</strong> local o finca</span>
+                    </li>
+                    <li class="trust-strip__item">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+                        </svg>
+                        <span><strong>Instalación ordenada</strong> sin frenar ventas</span>
+                    </li>
+                    <li class="trust-strip__item">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437l1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008z" />
+                        </svg>
+                        <span><strong>Equipos confiables</strong> (MikroTik / Ubiquiti)</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Soluciones por Rubro -->
+        <section id="rubros" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="overline">Especialización por sector</span>
+                    <h2 class="section-title">Infraestructura pensada para el ritmo real de tu actividad</h2>
+                    <p class="section-subtitle">
+                        Cada rubro tiene puntos críticos distintos. Seleccioná tu sector para ver cómo ordenamos tu conectividad y tus puestos operativos.
+                    </p>
+                </div>
+
+                <div class="sector-tabs reveal" role="tablist" aria-label="Sectores que atendemos">
+                    <button type="button" id="tab-gastronomia" class="sector-tab is-active" role="tab" aria-selected="true" aria-controls="panel-gastronomia" data-sector="gastronomia">
+                        <span class="sector-tab__index">01</span>
+                        Gastronomía y Comercios
+                    </button>
+                    <button type="button" id="tab-corralones" class="sector-tab" role="tab" aria-selected="false" aria-controls="panel-corralones" data-sector="corralones">
+                        <span class="sector-tab__index">02</span>
+                        Corralones, Galpones e Industria
+                    </button>
+                    <button type="button" id="tab-bodegas" class="sector-tab" role="tab" aria-selected="false" aria-controls="panel-bodegas" data-sector="bodegas">
+                        <span class="sector-tab__index">03</span>
+                        Bodegas, Fincas y Enoturismo
+                    </button>
+                </div>
+
+                <!-- Panel 1: Gastronomía -->
+                <article id="panel-gastronomia" class="sector-panel is-active" role="tabpanel" aria-labelledby="tab-gastronomia">
+                    <div class="sector-panel__media">
+                        <img src="imagenes/servicio-gastronomia.jpg" alt="Puesto de facturación POS e impresora comandera térmica funcionando en pizzería" width="1280" height="720" loading="lazy">
+                    </div>
+                    <div class="sector-panel__body">
+                        <span class="sector-panel__tag">Pizzerías · Restaurantes · Cafés · Locales</span>
+                        <h3 class="sector-panel__title">Comanderas y cajas que responden sin trabas en plena hora pico</h3>
+                        <p class="sector-panel__desc">
+                            Un viernes a la noche no puede dejar de imprimir la cocina ni caerse el cobro en mostrador porque se saturó el Wi-Fi del salón.
+                        </p>
+                        <ul class="sector-checklist">
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                                <span>Armado y cableado de puestos de caja, mostrador y comanderas térmicas en red (cocina, horno, barra).</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                                <span>Separación entre la red crítica de facturación/POSnet y el Wi-Fi abierto para clientes.</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                                <span>Ordenamiento de cables y protección de equipos frente a calor, grasa o cortes eléctricos.</span>
+                            </li>
+                        </ul>
+                        <div class="hero__actions" style="margin-bottom: 0;">
+                            <a href="#contacto" class="btn btn--primary btn--sm js-prefill-service" data-service-value="Puestos de venta y comanderas (Gastronomía / Comercio)">
+                                Presupuestar puestos / comanderas
+                            </a>
+                            <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20tengo%20un%20local%20gastron%C3%B3mico%2Fcomercio%20y%20quiero%20consultar%20por%20puestos%20de%20comanderas%20y%20red." target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
+                                WhatsApp directo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Panel 2: Corralones e Industria -->
+                <article id="panel-corralones" class="sector-panel" role="tabpanel" aria-labelledby="tab-corralones">
+                    <div class="sector-panel__media">
+                        <img src="imagenes/servicio-corralon.jpg" alt="Rack de red estructurado y cámara de seguridad exterior en galpón de corralón" width="1280" height="720" loading="lazy">
+                    </div>
+                    <div class="sector-panel__body">
+                        <span class="sector-panel__tag">Corralones · Depósitos · Aserraderos · Parque Industrial</span>
+                        <h3 class="sector-panel__title">Enlaces firmes entre oficinas, galpones y cámaras perimetrales</h3>
+                        <p class="sector-panel__desc">
+                            En predios con estructuras metálicas, polvo y distancias grandes, un router común no alcanza. Diagnosticamos y estabilizamos toda la comunicación del predio.
+                        </p>
+                        <ul class="sector-checklist">
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                                <span>Alineación, revisión y montaje de enlaces inalámbricos punto a punto entre antenas exteriores.</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                                <span>Restablecimiento y vínculo de red para cámaras IP/CCTV ubicadas en playas de carga, básculas o portones.</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                                <span>Saneamiento de racks, switches PoE y puestos de despacho/stock en depósito.</span>
+                            </li>
+                        </ul>
+                        <div class="hero__actions" style="margin-bottom: 0;">
+                            <a href="#contacto" class="btn btn--primary btn--sm js-prefill-service" data-service-value="Enlaces de antenas, redes y cámaras (Corralón / Galpón)">
+                                Solicitar revisión de red y antenas
+                            </a>
+                            <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20necesito%20revisar%20redes%2C%20enlaces%20de%20antenas%20o%20conexi%C3%B3n%20de%20c%C3%A1maras%20en%20un%20predio%2Fgalp%C3%B3n." target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
+                                WhatsApp directo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Panel 3: Bodegas y Fincas -->
+                <article id="panel-bodegas" class="sector-panel" role="tabpanel" aria-labelledby="tab-bodegas">
+                    <div class="sector-panel__media">
+                        <img src="imagenes/servicio-bodegas.jpg" alt="Conectividad exterior discreta entre nave de producción y restaurante en bodega de Luján de Cuyo" width="1280" height="720" loading="lazy">
+                    </div>
+                    <div class="sector-panel__body">
+                        <span class="sector-panel__tag">Bodegas · Fincas · Hospitalidad y Turismo</span>
+                        <h3 class="sector-panel__title">Conectividad integrada desde la nave de producción hasta el salón de turismo</h3>
+                        <p class="sector-panel__desc">
+                            Unimos edificios distantes cuidando la estética arquitectónica de la bodega y asegurando operación fluida tanto en vendimia como en eventos y degustaciones.
+                        </p>
+                        <ul class="sector-checklist">
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                                <span>Enlaces inalámbricos de alta capacidad entre administración, naves de elaboración, garita y restaurante.</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                                <span>Wi-Fi de alta densidad para turistas y eventos aislado de los sistemas administrativos y puntos de venta.</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                                <span>Conectividad para cámaras perimetrales y respaldos automáticos de documentación crítica.</span>
+                            </li>
+                        </ul>
+                        <div class="hero__actions" style="margin-bottom: 0;">
+                            <a href="#contacto" class="btn btn--primary btn--sm js-prefill-service" data-service-value="Infraestructura de red y Wi-Fi (Bodega / Finca)">
+                                Coordinar visita en bodega / finca
+                            </a>
+                            <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20queremos%20consultar%20por%20conectividad%20y%20redes%20para%20una%20bodega%2Ffinca%20en%20Luj%C3%A1n." target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
+                                WhatsApp directo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Servicios Técnicos -->
+        <section id="servicios" class="section section--alt">
+            <div class="container">
+                <div class="section-header section-header--split reveal">
+                    <div class="section-header__title-group">
+                        <span class="overline">Capacidades Técnicas</span>
+                        <h2 class="section-title">Qué instalamos, diagnosticamos y dejamos funcionando</h2>
+                    </div>
+                    <p class="section-subtitle section-header__desc" style="margin-top: 0;">
+                        Soluciones concretas orientadas a estabilidad comercial, orden en el cableado y facilidad de mantenimiento.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Servicio 01 -->
+                    <article class="service-card reveal">
+                        <div>
+                            <div class="service-card__top">
+                                <span class="service-card__num">01 / CONECTIVIDAD EXTERIOR E INTERIOR</span>
+                                <span class="service-card__icon" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z" />
+                                    </svg>
+                                </span>
+                            </div>
+                            <h3 class="service-card__title">Enlaces de Antenas y Redes Empresariales</h3>
+                            <p class="service-card__desc">
+                                Configuración y diagnóstico de enlaces inalámbricos Punto a Punto y Multipunto para llevar internet y red local entre edificios, galpones o fincas. Optimización de routers, puntos de acceso Wi-Fi empresariales y ordenamiento de racks.
+                            </p>
+                        </div>
+                        <div class="service-card__meta">Enlaces PtP · VLANs · Cableado UTP · Racks &amp; Switches</div>
+                    </article>
+
+                    <!-- Servicio 02 -->
+                    <article class="service-card reveal">
+                        <div>
+                            <div class="service-card__top">
+                                <span class="service-card__num">02 / PUNTOS DE VENTA Y GASTRONOMÍA</span>
+                                <span class="service-card__icon" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0110.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0l.229 2.523a1.125 1.125 0 01-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0021 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 00-1.913-.247M6.34 18H5.25A2.25 2.25 0 013 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 011.913-.247m10.5 0a48.536 48.536 0 00-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5zm-3 0h.008v.008H15V10.5z" />
+                                    </svg>
+                                </span>
+                            </div>
+                            <h3 class="service-card__title">Armado de Puestos POS y Comanderas</h3>
+                            <p class="service-card__desc">
+                                Montaje completo de estaciones de cobro, monitores táctiles, lectores e impresoras comanderas térmicas por red Ethernet (IP fija) en cocina, barra o mostrador para evitar desconexiones en pleno despacho.
+                            </p>
+                        </div>
+                        <div class="service-card__meta">Comanderas IP / USB · Puestos de Caja · Red Dedicada</div>
+                    </article>
+
+                    <!-- Servicio 03 -->
+                    <article class="service-card reveal">
+                        <div>
+                            <div class="service-card__top">
+                                <span class="service-card__num">03 / COMUNICACIÓN DE VIDEOVIGILANCIA</span>
+                                <span class="service-card__icon" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5l4.72-4.72a.75.75 0 011.28.53v11.38a.75.75 0 01-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 002.25-2.25v-9a2.25 2.25 0 00-2.25-2.25h-9A2.25 2.25 0 002.25 7.5v9a2.25 2.25 0 002.25 2.25z" />
+                                    </svg>
+                                </span>
+                            </div>
+                            <h3 class="service-card__title">Vínculo de Red para Cámaras y NVR</h3>
+                            <p class="service-card__desc">
+                                Solución a cortes de imagen, pérdida de paquetes o cámaras desconectadas en galpones y accesos lejanos. Revisión de switches PoE, enlaces de antenas dedicados a CCTV y acceso remoto estable desde el celular u oficina.
+                            </p>
+                        </div>
+                        <div class="service-card__meta">Cámaras IP · Switches PoE · Enlaces a NVR / DVR</div>
+                    </article>
+
+                    <!-- Servicio 04 -->
+                    <article class="service-card reveal">
+                        <div>
+                            <div class="service-card__top">
+                                <span class="service-card__num">04 / CONTINUIDAD EN OFICINA Y MOSTRADOR</span>
+                                <span class="service-card__icon" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 01.9-2.7L5.737 5.1a3.375 3.375 0 012.7-1.35h7.126c1.062 0 2.062.5 2.7 1.35l2.587 3.45a4.5 4.5 0 01.9 2.7m0 0a3 3 0 01-3 3m0 3h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008zm-3 6h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008z" />
+                                    </svg>
+                                </span>
+                            </div>
+                            <h3 class="service-card__title">Puestos Administrativos y Respaldos</h3>
+                            <p class="service-card__desc">
+                                Puesta a punto, actualización y mantenimiento preventivo de las computadoras de administración, facturación y despacho. Esquemas de backup automático para resguardar bases de datos y archivos del negocio.
+                            </p>
+                        </div>
+                        <div class="service-card__meta">Equipos Comerciales · Backups Automáticos · Soporte PyME</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Casos Reales de Resolución -->
+        <section id="casos" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="overline">Problemas frecuentes que resolvemos</span>
+                    <h2 class="section-title">Escenarios reales en comercios y predios de Luján</h2>
+                    <p class="section-subtitle">
+                        Ejemplos concretos de intervenciones habituales donde una red bien diseñada evita pérdidas de tiempo y ventas.
+                    </p>
+                </div>
+
+                <div class="cases-list reveal">
+                    <div class="case-row">
+                        <div>
+                            <span class="case-row__sector">Pizzería y Salón Gastronómico</span>
+                            <span class="case-row__zone">Gastronomía · Horario nocturno</span>
+                        </div>
+                        <div>
+                            <span class="case-row__col-label">Problema detectado</span>
+                            <p class="case-row__text">Comanderas por Wi-Fi que dejaban de imprimir pedidos en cocina cuando se llenaba el salón de clientes.</p>
+                        </div>
+                        <div>
+                            <span class="case-row__col-label">Intervención</span>
+                            <p class="case-row__text">Cableado de red directo con IP fija para caja, barra y horno, separando el tráfico interno del Wi-Fi público.</p>
+                        </div>
+                        <div>
+                            <span class="case-row__col-label">Resultado</span>
+                            <p class="case-row__result">Impresión instantánea de comandas y cobros sin microcortes en noches de máxima demanda.</p>
+                        </div>
+                    </div>
+
+                    <div class="case-row">
+                        <div>
+                            <span class="case-row__sector">Corralón y Playa de Materiales</span>
+                            <span class="case-row__zone">Predio amplio · Galpones</span>
+                        </div>
+                        <div>
+                            <span class="case-row__col-label">Problema detectado</span>
+                            <p class="case-row__text">Cámaras del fondo del predio con cortes constantes e interferencia en el vínculo entre antenas e internet.</p>
+                        </div>
+                        <div>
+                            <span class="case-row__col-label">Intervención</span>
+                            <p class="case-row__text">Realineación y reconfiguración de frecuencia en antenas exteriores, revisión de PoE y saneamiento de red al grabador.</p>
+                        </div>
+                        <div>
+                            <span class="case-row__col-label">Resultado</span>
+                            <p class="case-row__result">Transmisión continua de todas las cámaras IP y red estable en el puesto de despacho del galpón.</p>
+                        </div>
+                    </div>
+
+                    <div class="case-row">
+                        <div>
+                            <span class="case-row__sector">Bodega y Espacio de Visitas</span>
+                            <span class="case-row__zone">Producción · Enoturismo</span>
+                        </div>
+                        <div>
+                            <span class="case-row__col-label">Problema detectado</span>
+                            <p class="case-row__text">Zonas ciegas sin cobertura entre administración, nave de producción y terraza de degustación.</p>
+                        </div>
+                        <div>
+                            <span class="case-row__col-label">Intervención</span>
+                            <p class="case-row__text">Enlace inalámbrico exterior entre edificios y puntos de acceso Wi-Fi segmentados para personal y visitantes.</p>
+                        </div>
+                        <div>
+                            <span class="case-row__col-label">Resultado</span>
+                            <p class="case-row__result">Cobertura pareja en todo el predio protegiendo la seguridad de la red administrativa y facturación.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Sección Servicios -->
-        <section id="servicios" class="py-24">
-            <div class="container mx-auto px-6">
-                <div class="text-center mb-16 fade-in-up">
-                    <h2 class="text-4xl font-bold text-white">Mis Servicios</h2>
-                    <p class="text-slate-400 mt-2 text-lg">Soluciones a medida para cada problema informático.</p>
-                    <div class="inline-block w-24 h-1 bg-amber-500 rounded mt-4"></div>
+        <!-- Proceso de Trabajo & Cercanía Local -->
+        <section id="proceso" class="section section--alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="overline">Metodología de trabajo</span>
+                    <h2 class="section-title">Orden, diagnóstico claro y cero improvisación</h2>
+                    <p class="section-subtitle">
+                        Trabajamos coordinando horarios para interferir lo mínimo posible con la atención al público o el despacho de mercadería.
+                    </p>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Tarjeta de Servicio -->
-                    <div class="glassmorphism p-8 rounded-xl fade-in-up transform hover:-translate-y-2 transition-transform duration-300">
-                        <div class="bg-emerald-500/10 text-emerald-400 rounded-lg h-16 w-16 flex items-center justify-center mb-6"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg></div>
-                        <h3 class="text-xl font-bold text-white mb-2">Sistemas Operativos</h3>
-                        <p class="text-slate-400">Instalación y optimización de Windows y Linux. Tu equipo como nuevo, rápido y seguro.</p>
+                <div class="process-grid">
+                    <div class="process-step reveal">
+                        <span class="process-step__num">PASO 01</span>
+                        <h3 class="process-step__title">Relevamiento en el lugar</h3>
+                        <p class="process-step__desc">Visitamos tu local, galpón o bodega para medir distancias, línea de vista de antenas, cableado existente y puntos críticos.</p>
                     </div>
-                    <!-- Tarjeta de Servicio -->
-                    <div class="glassmorphism p-8 rounded-xl fade-in-up transform hover:-translate-y-2 transition-transform duration-300" style="transition-delay: 100ms;">
-                        <div class="bg-emerald-500/10 text-emerald-400 rounded-lg h-16 w-16 flex items-center justify-center mb-6"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" /></svg></div>
-                        <h3 class="text-xl font-bold text-white mb-2">Backups y Respaldo</h3>
-                        <p class="text-slate-400">Protejo tu información valiosa con copias de seguridad automáticas y manuales.</p>
+                    <div class="process-step reveal">
+                        <span class="process-step__num">PASO 02</span>
+                        <h3 class="process-step__title">Propuesta y presupuesto</h3>
+                        <p class="process-step__desc">Te presentamos una solución honesta y escalable, recomendando los equipos exactos que tu operación necesita (ni de menos, ni gastos innecesarios).</p>
                     </div>
-                     <!-- Tarjeta de Servicio -->
-                    <div class="glassmorphism p-8 rounded-xl fade-in-up transform hover:-translate-y-2 transition-transform duration-300" style="transition-delay: 200ms;">
-                        <div class="bg-emerald-500/10 text-emerald-400 rounded-lg h-16 w-16 flex items-center justify-center mb-6"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071a10 10 0 0114.142 0M1.394 9.393a15 15 0 0121.213 0" /></svg></div>
-                        <h3 class="text-xl font-bold text-white mb-2">Redes y Conectividad</h3>
-                        <p class="text-slate-400">Configuro tu red Wi-Fi y routers para una conexión perfecta en cada rincón.</p>
+                    <div class="process-step reveal">
+                        <span class="process-step__num">PASO 03</span>
+                        <h3 class="process-step__title">Instalación prolija</h3>
+                        <p class="process-step__desc">Montaje ordenado, identificación de cables/IPs y pruebas de carga reales con tus comanderas, cámaras o puestos antes de retirarnos.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <span class="process-step__num">PASO 04</span>
+                        <h3 class="process-step__title">Soporte y seguimiento</h3>
+                        <p class="process-step__desc">Quedás en contacto directo con quien conoce tu red por dentro, con opción de mantenimiento periódico para empresas.</p>
+                    </div>
+                </div>
+
+                <div class="about-banner reveal">
+                    <div>
+                        <span class="overline">Respaldo Local</span>
+                        <h3 class="about-banner__title">Hablás directo con el técnico que releva, instala y responde</h3>
+                        <p class="about-banner__text">
+                            Soy de Luján de Cuyo y conozco de primera mano la dinámica de los comercios gastronómicos, depósitos y establecimientos vitivinícolas de la zona. Mi prioridad es que tu infraestructura quede documentada, limpia y funcionando de forma previsible.
+                        </p>
+                    </div>
+                    <div class="about-banner__zones">
+                        <h4 class="about-banner__zones-title">Zonas de cobertura habitual</h4>
+                        <p class="about-banner__zones-list">
+                            Centro de Luján · Chacras de Coria · Mayor Drummond · Carrodilla · Vistalba · Las Compuertas · Perdriel · Agrelo · Parque Industrial · Ugarteche.
+                        </p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Sección Proceso -->
-        <section id="proceso" class="py-24">
-             <div class="container mx-auto px-6">
-                 <div class="text-center mb-16 fade-in-up">
-                    <h2 class="text-4xl font-bold text-white">Mi Proceso de Trabajo</h2>
-                    <p class="text-slate-400 mt-2 text-lg">Simple, transparente y efectivo.</p>
-                    <div class="inline-block w-24 h-1 bg-amber-500 rounded mt-4"></div>
-                </div>
-                <div class="grid md:grid-cols-3 gap-8 text-center">
-                    <!-- Paso 1 -->
-                    <div class="fade-in-up">
-                        <div class="mx-auto h-24 w-24 flex items-center justify-center bg-emerald-500 text-white text-3xl font-bold rounded-full border-4 border-slate-700 shadow-lg">1</div>
-                        <h3 class="font-bold text-xl text-white mt-6 mb-2">Contacto</h3>
-                        <p class="text-slate-400 px-4">Me contás tu problema por WhatsApp o formulario.</p>
+        <!-- Contacto -->
+        <section id="contacto" class="section">
+            <div class="container contact-grid">
+                <div class="contact-direct reveal">
+                    <div>
+                        <span class="overline">Contacto Directo</span>
+                        <h2 class="section-title">Coordinemos una revisión técnica</h2>
+                        <p class="section-subtitle">
+                            Contame brevemente qué rubro tenés y qué necesitás armar o revisar. Por WhatsApp suelo responder más rápido cuando estoy en calle o instalaciones.
+                        </p>
                     </div>
-                     <!-- Paso 2 -->
-                    <div class="fade-in-up" style="transition-delay: 200ms;">
-                         <div class="mx-auto h-24 w-24 flex items-center justify-center bg-emerald-500 text-white text-3xl font-bold rounded-full border-4 border-slate-700 shadow-lg">2</div>
-                        <h3 class="font-bold text-xl text-white mt-6 mb-2">Diagnóstico</h3>
-                        <p class="text-slate-400 px-4">Analizo la situación y te presento un presupuesto claro.</p>
-                    </div>
-                     <!-- Paso 3 -->
-                    <div class="fade-in-up" style="transition-delay: 400ms;">
-                         <div class="mx-auto h-24 w-24 flex items-center justify-center bg-emerald-500 text-white text-3xl font-bold rounded-full border-4 border-slate-700 shadow-lg">3</div>
-                        <h3 class="font-bold text-xl text-white mt-6 mb-2">Solución</h3>
-                        <p class="text-slate-400 px-4">Aplico la solución de forma eficiente para que vuelvas a trabajar.</p>
-                    </div>
-                </div>
-             </div>
-        </section>
 
-        <!-- Sección Sobre Mí -->
-        <section id="nosotros" class="py-24">
-            <div class="container mx-auto px-6">
-                <div class="flex flex-col md:flex-row items-center gap-12">
-                    <div class="relative md:w-1/2 w-full h-96 rounded-xl overflow-hidden shadow-xl fade-in-up">
-                        <!-- Imagen de fondo -->
-                        <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('imagenes/portada.png');"></div>
-                        <!-- Capa oscura para mejorar contraste -->
-                        <div class="absolute inset-0 bg-slate-900/50"></div>
-                        <!-- Contenedor del logo superpuesto -->
-                        <div class="absolute inset-0 flex items-center justify-center p-8">
-                            <div class="text-center opacity-70" style="mix-blend-mode: screen; text-shadow: 0 0 15px rgba(52, 211, 153, 0.4);">
-                                <!-- Logo SVG (ligeramente más pequeño) -->
-                                <svg class="w-20 h-20 md:w-24 md:h-24 text-emerald-400 mx-auto" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
-                                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z" />
+                    <div class="contact-channels">
+                        <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20te%20escribo%20desde%20la%20web%20para%20hacerte%20una%20consulta%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" id="contact-card-whatsapp" class="contact-channel">
+                            <span class="contact-channel__icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.1-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.134-.38-.232z"/>
                                 </svg>
-                                <!-- Nombre (ligeramente más pequeño) -->
-                                <span class="text-3xl md:text-4xl font-extrabold text-white tracking-widest mt-3 block">Luján<span class="text-emerald-400">Tech</span></span>
+                            </span>
+                            <span>
+                                <span class="contact-channel__label">WhatsApp / Teléfono</span>
+                                <span class="contact-channel__value">261 331-5566</span>
+                            </span>
+                        </a>
+
+                        <a href="mailto:contacto@lujantech.com.ar" id="contact-card-email" class="contact-channel">
+                            <span class="contact-channel__icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                                </svg>
+                            </span>
+                            <span>
+                                <span class="contact-channel__label">Correo Electrónico</span>
+                                <span class="contact-channel__value">contacto@lujantech.com.ar</span>
+                            </span>
+                        </a>
+
+                        <a href="https://www.instagram.com/lujantechmza" target="_blank" rel="noopener noreferrer" id="contact-card-instagram" class="contact-channel">
+                            <span class="contact-channel__icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.441-.645 1.441-1.44-.645-1.44-1.441-1.44z"/>
+                                </svg>
+                            </span>
+                            <span>
+                                <span class="contact-channel__label">Trabajos y Novedades</span>
+                                <span class="contact-channel__value">@lujantechmza</span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel reveal">
+                    <form id="contact-form" action="https://formspree.io/f/xkgbyqqw" method="POST">
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="input-name" class="form-label">Nombre y Apellido</label>
+                                <input type="text" name="name" id="input-name" placeholder="Tu nombre" class="form-control" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="input-company" class="form-label">Empresa / Comercio</label>
+                                <input type="text" name="empresa" id="input-company" placeholder="Ej: Pizzería / Corralón / Bodega" class="form-control">
+                            </div>
+
+                            <div class="form-field form-field--full">
+                                <label for="service-select" class="form-label">¿Qué necesitás resolver?</label>
+                                <select name="servicio" id="service-select" class="form-control" required>
+                                    <option value="Enlaces de antenas, redes y cámaras (Corralón / Galpón)">Enlaces de antenas, redes y cámaras (Corralón / Galpón)</option>
+                                    <option value="Puestos de venta y comanderas (Gastronomía / Comercio)">Puestos de venta y comanderas (Gastronomía / Comercio)</option>
+                                    <option value="Infraestructura de red y Wi-Fi (Bodega / Finca)">Infraestructura de red y Wi-Fi (Bodega / Finca)</option>
+                                    <option value="Mantenimiento de puestos administrativos y backups">Mantenimiento de puestos administrativos y backups</option>
+                                    <option value="Otra consulta técnica para empresa">Otra consulta técnica</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="input-phone" class="form-label">Teléfono / WhatsApp</label>
+                                <input type="tel" name="telefono" id="input-phone" placeholder="Ej: 261 555-1234" class="form-control" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="input-email" class="form-label">Correo Electrónico</label>
+                                <input type="email" name="email" id="input-email" placeholder="nombre@empresa.com" class="form-control" required>
+                            </div>
+
+                            <div class="form-field form-field--full">
+                                <label for="input-message" class="form-label">Detalle de la consulta o ubicación</label>
+                                <textarea name="message" id="input-message" rows="4" placeholder="Contame brevemente qué equipos o sectores quieren conectar y en qué zona de Luján están..." class="form-control" required></textarea>
                             </div>
                         </div>
-                    </div>
-                    <div class="md:w-1/2 fade-in-up" style="transition-delay: 200ms;">
-                        <h2 class="text-4xl font-bold text-white mb-4">Un profesional de confianza a tu lado</h2>
-                        <p class="text-slate-400 mb-6 text-lg">Mi pasión es la tecnología y mi objetivo es que la tuya funcione sin problemas. Ofrezco un servicio personal, honesto y enfocado en darte la mejor solución, no la más cara.</p>
-                        <div class="border-l-4 border-amber-500 pl-4">
-                            <p class="text-slate-400 italic">"La calidad en un servicio o producto no es lo que tú pones en él. Es lo que el cliente obtiene de él." - Peter Drucker</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- Sección Contacto -->
-        <section id="contacto" class="py-24">
-            <div class="container mx-auto px-6">
-                <div class="text-center mb-12 fade-in-up">
-                    <h2 class="text-4xl font-bold text-white">Contactame</h2>
-                    <p class="text-slate-400 mt-2 text-lg">Estoy listo para resolver tus dudas y problemas técnicos.</p>
-                    <div class="inline-block w-24 h-1 bg-amber-500 rounded mt-4"></div>
-                </div>
-                <div class="max-w-2xl mx-auto glassmorphism rounded-xl shadow-lg p-8 lg:p-12 fade-in-up">
-                    <form id="contact-form" action="https://formspree.io/f/xkgbyqqw" method="POST">
-                        <div class="mb-5">
-                            <label for="name" class="block text-slate-300 font-semibold mb-2">Nombre</label>
-                            <input type="text" name="name" id="name" placeholder="Tu nombre" class="w-full bg-slate-800 border border-slate-700 rounded-lg py-3 px-4 text-white focus:outline-none focus:ring-2 focus:ring-emerald-500" required>
-                        </div>
-                         <div class="mb-5">
-                            <label for="email" class="block text-slate-300 font-semibold mb-2">Correo Electrónico</label>
-                            <input type="email" name="email" id="email" placeholder="tu@email.com" class="w-full bg-slate-800 border border-slate-700 rounded-lg py-3 px-4 text-white focus:outline-none focus:ring-2 focus:ring-emerald-500" required>
-                        </div>
-                        <div class="mb-6">
-                            <label for="message" class="block text-slate-300 font-semibold mb-2">Mensaje</label>
-                            <textarea name="message" id="message" rows="5" placeholder="Describí tu problema o consulta..." class="w-full bg-slate-800 border border-slate-700 rounded-lg py-3 px-4 text-white focus:outline-none focus:ring-2 focus:ring-emerald-500" required></textarea>
-                        </div>
-                        <div class="text-center">
-                            <button type="submit" class="w-full primary-button font-bold py-3 px-12 rounded-lg text-lg">
-                                Enviar Consulta
-                            </button>
-                        </div>
+                        <button type="submit" id="submit-contact-btn" class="btn btn--primary form-submit">
+                            Enviar solicitud de relevamiento
+                        </button>
+                        <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
                     </form>
-                    <div id="form-status" class="text-center mt-6 h-6"></div>
                 </div>
             </div>
         </section>
     </main>
 
     <!-- Footer -->
-    <footer class="bg-slate-900 border-t border-slate-800 py-8">
-        <div class="container mx-auto px-6 text-center text-slate-400">
-            <p class="mb-4">Soporte Técnico Informático en Luján de Cuyo, Mendoza. <br> Cel: 2613315566 | Email: <a href="mailto:contacto@lujantech.com.ar" class="hover:text-emerald-400 transition-colors">contacto@lujantech.com.ar</a></p>
-        
-            <!-- INICIO: Icono de Instagram -->
-            <div class="flex justify-center items-center space-x-6 mb-4">
-                <a href="https://www.instagram.com/lujantechmza" target="_blank" rel="noopener noreferrer" aria-label="Visita nuestro Instagram" class="text-slate-400 hover:text-emerald-400 transition-colors">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.441-.645 1.441-1.44-.645-1.44-1.441-1.44z"/>
-                    </svg>
-                </a>
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div class="site-footer__meta">
+                <strong style="color: var(--text-primary);">LujánTech</strong> — Infraestructura IT, Redes y Puestos Comerciales en Luján de Cuyo, Mendoza.<br>
+                Tel / WhatsApp: <a href="https://wa.me/5492613315566">261 331-5566</a> · Email: <a href="mailto:contacto@lujantech.com.ar">contacto@lujantech.com.ar</a>
             </div>
-            <!-- FIN: Icono de Instagram -->
-        
-            <p>&copy; 2025 LujánTech. Todos los derechos reservados.</p>
-            <p class="mt-2 text-sm"><span class="text-slate-300">Sitio desarrollado por </span><a href="https://nicomaure.com.ar" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-400 underline hover:text-white transition-colors text-lg">nicomaure</a></p>
+            <div class="site-footer__credit">
+                &copy; 2026 LujánTech · Sitio desarrollado por <a href="https://nicomaure.com.ar" target="_blank" rel="noopener noreferrer">nicomaure</a>
+            </div>
         </div>
     </footer>
 
-    <!-- Botón Flotante de WhatsApp -->
-    <a href="https://wa.me/5492613315566" target="_blank" class="whatsapp-float flex items-center justify-center" aria-label="Contactar por WhatsApp">
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="currentColor" viewBox="0 0 16 16">
+    <!-- Botón Flotante WhatsApp -->
+    <a href="https://wa.me/5492613315566?text=Hola%20Luj%C3%A1nTech%2C%20quisiera%20hacer%20una%20consulta%20t%C3%A9cnica." target="_blank" rel="noopener noreferrer" id="whatsapp-floating-btn" class="whatsapp-fab" aria-label="Contactar por WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
             <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.1-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.134-.38-.232z"/>
         </svg>
+        <span>WhatsApp</span>
     </a>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            // Animaciones de scroll
-            const observers = [];
-            const sliders = document.querySelectorAll('.fade-in-up');
+        document.addEventListener('DOMContentLoaded', function () {
+            // 1. Menú móvil
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileDrawer = document.getElementById('mobile-drawer');
 
-            sliders.forEach((slider, index) => {
-                const appearOptions = {
-                    threshold: 0.1,
-                    rootMargin: "0px 0px -50px 0px"
-                };
+            if (menuBtn && mobileDrawer) {
+                menuBtn.addEventListener('click', function () {
+                    const isOpen = mobileDrawer.classList.toggle('is-open');
+                    menuBtn.setAttribute('aria-expanded', String(isOpen));
+                });
 
-                const appearOnScroll = new IntersectionObserver(function(entries, observer) {
-                    entries.forEach(entry => {
-                        if (!entry.isIntersecting) {
-                            return;
-                        }
-                        entry.target.classList.add('visible');
-                        observer.unobserve(entry.target);
+                mobileDrawer.querySelectorAll('a').forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        mobileDrawer.classList.remove('is-open');
+                        menuBtn.setAttribute('aria-expanded', 'false');
                     });
-                }, appearOptions);
+                });
+            }
 
-                appearOnScroll.observe(slider);
-                observers.push(appearOnScroll);
+            // 2. Pestañas interactivas de Soluciones por Rubro
+            const tabs = document.querySelectorAll('.sector-tab');
+            const panels = document.querySelectorAll('.sector-panel');
+
+            tabs.forEach(function (tab) {
+                tab.addEventListener('click', function () {
+                    const targetId = tab.getAttribute('aria-controls');
+
+                    tabs.forEach(function (t) {
+                        t.classList.remove('is-active');
+                        t.setAttribute('aria-selected', 'false');
+                    });
+                    panels.forEach(function (p) {
+                        p.classList.remove('is-active');
+                    });
+
+                    tab.classList.add('is-active');
+                    tab.setAttribute('aria-selected', 'true');
+                    const activePanel = document.getElementById(targetId);
+                    if (activePanel) {
+                        activePanel.classList.add('is-active');
+                    }
+                });
             });
 
-            // Script para el formulario de contacto con Formspree
-            const form = document.getElementById('contact-form');
-            const statusDiv = document.getElementById('form-status');
+            // 3. Pre-selección automática del rubro en el formulario al hacer clic desde un panel
+            const serviceSelect = document.getElementById('service-select');
+            document.querySelectorAll('.js-prefill-service').forEach(function (trigger) {
+                trigger.addEventListener('click', function () {
+                    const val = trigger.getAttribute('data-service-value');
+                    if (serviceSelect && val) {
+                        serviceSelect.value = val;
+                    }
+                });
+            });
 
-            async function handleSubmit(event) {
-                event.preventDefault();
-                const data = new FormData(event.target);
-                statusDiv.innerHTML = '<span class="text-emerald-400">Enviando...</span>';
-                fetch(event.target.action, {
-                    method: form.method,
-                    body: data,
-                    headers: {
-                        'Accept': 'application/json'
-                    }
-                }).then(response => {
-                    if (response.ok) {
-                        statusDiv.innerHTML = "¡Gracias! Tu mensaje fue enviado con éxito.";
-                        statusDiv.className = 'text-emerald-400 font-semibold';
-                        form.reset();
-                    } else {
-                        response.json().then(data => {
-                            if (Object.hasOwn(data, 'errors')) {
-                                statusDiv.innerHTML = data["errors"].map(error => error["message"]).join(", ");
-                            } else {
-                                statusDiv.innerHTML = "Hubo un error al enviar el formulario.";
-                            }
-                            statusDiv.className = 'text-red-400 font-semibold';
-                        })
-                    }
-                }).catch(error => {
-                    statusDiv.innerHTML = "Hubo un error al enviar el formulario.";
-                    statusDiv.className = 'text-red-400 font-semibold';
+            // 4. Animaciones suaves al hacer scroll
+            const revealItems = document.querySelectorAll('.reveal:not(.is-visible)');
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver(function (entries, obs) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            obs.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+                revealItems.forEach(function (el) {
+                    observer.observe(el);
+                });
+            } else {
+                revealItems.forEach(function (el) {
+                    el.classList.add('is-visible');
                 });
             }
-            form.addEventListener("submit", handleSubmit);
 
-            // ---> INICIO: CÓDIGO PARA MENÚ MÓVIL <---
-            const menuBtn = document.getElementById('menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const mobileLinks = mobileMenu.querySelectorAll('a');
+            // 5. Envío del formulario vía Formspree
+            const form = document.getElementById('contact-form');
+            const statusDiv = document.getElementById('form-status');
+            const submitBtn = document.getElementById('submit-contact-btn');
 
-            if (menuBtn && mobileMenu) {
-                // Alternar visibilidad del menú
-                menuBtn.addEventListener('click', () => {
-                    mobileMenu.classList.toggle('hidden');
-                });
+            if (form && statusDiv) {
+                form.addEventListener('submit', function (event) {
+                    event.preventDefault();
+                    const data = new FormData(form);
+                    statusDiv.textContent = 'Enviando solicitud...';
+                    statusDiv.className = 'form-status';
+                    if (submitBtn) submitBtn.disabled = true;
 
-                // Opcional: Cerrar el menú al hacer clic en un enlace
-                mobileLinks.forEach(link => {
-                    link.addEventListener('click', () => {
-                        mobileMenu.classList.add('hidden');
+                    fetch(form.action, {
+                        method: form.method,
+                        body: data,
+                        headers: { 'Accept': 'application/json' }
+                    }).then(function (response) {
+                        if (submitBtn) submitBtn.disabled = false;
+                        if (response.ok) {
+                            statusDiv.textContent = '¡Gracias! Recibimos tu solicitud y te contactaremos a la brevedad.';
+                            statusDiv.className = 'form-status form-status--ok';
+                            form.reset();
+                        } else {
+                            response.json().then(function (resData) {
+                                if (resData && Object.hasOwn(resData, 'errors')) {
+                                    statusDiv.textContent = resData.errors.map(function (e) { return e.message; }).join(', ');
+                                } else {
+                                    statusDiv.textContent = 'No pudimos enviar el formulario. Podés escribirnos directo por WhatsApp.';
+                                }
+                                statusDiv.className = 'form-status form-status--error';
+                            }).catch(function () {
+                                statusDiv.textContent = 'No pudimos enviar el formulario. Podés escribirnos directo por WhatsApp.';
+                                statusDiv.className = 'form-status form-status--error';
+                            });
+                        }
+                    }).catch(function () {
+                        if (submitBtn) submitBtn.disabled = false;
+                        statusDiv.textContent = 'Error de conexión. Podés escribirnos directo por WhatsApp al 261 331-5566.';
+                        statusDiv.className = 'form-status form-status--error';
                     });
                 });
             }
-            // ---> FIN: CÓDIGO PARA MENÚ MÓVIL <---
         });
     </script>
 </body>
